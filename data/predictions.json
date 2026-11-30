@@ -74829,6 +74829,17 @@
       "SNDK",
       "SOXL",
       "WDC"
+    ],
+    "2026-11-30_post": [
+      "ASX",
+      "DRAM",
+      "MRVL",
+      "MU",
+      "MXL",
+      "SNDK",
+      "SOXL",
+      "TSLA",
+      "WDC"
     ]
   },
   "extended_trigger_count": {
@@ -74951,7 +74962,8 @@
     "2026-11-07_post": 16,
     "2026-11-11_post": 5,
     "2026-11-13_post": 6,
-    "2026-11-14_post": 12
+    "2026-11-14_post": 12,
+    "2026-11-30_post": 9
   },
   "pending_protection": [],
   "pending_entries": [],
