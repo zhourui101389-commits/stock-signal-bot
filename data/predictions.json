@@ -73861,6 +73861,20 @@
       "SOXL",
       "TSLA",
       "WDC"
+    ],
+    "2026-12-01_pre": [
+      "ASX",
+      "DECK",
+      "DRAM",
+      "INTC",
+      "MRNA",
+      "MRVL",
+      "MU",
+      "MXL",
+      "SNDK",
+      "SOXL",
+      "TSLA",
+      "WDC"
     ]
   },
   "extended_trigger_count": {
@@ -73984,7 +73998,8 @@
     "2026-11-11_post": 5,
     "2026-11-13_post": 6,
     "2026-11-14_post": 12,
-    "2026-11-30_post": 9
+    "2026-11-30_post": 9,
+    "2026-12-01_pre": 12
   },
   "pending_protection": [],
   "pending_entries": [],
