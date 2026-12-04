@@ -13,16 +13,9 @@
       "stop_loss": null,
       "verdict": "",
       "source": "core",
-      "ai_failed": true,
+      "ai_failed": false,
       "tech_confirmed": null,
-      "shadow_verdict": {
-        "model": "gemini-flash-latest",
-        "final_direction": "中性",
-        "conviction": "中",
-        "action": "持有观望",
-        "tech_confirmed": true,
-        "verdict": "承压MA200均线且AI板块回调，暂观望"
-      }
+      "shadow_verdict": null
     },
     {
       "symbol": "NVDA",
@@ -36,7 +29,7 @@
       "stop_loss": null,
       "verdict": "",
       "source": "core",
-      "ai_failed": true,
+      "ai_failed": false,
       "tech_confirmed": null,
       "shadow_verdict": null
     },
@@ -52,7 +45,7 @@
       "stop_loss": null,
       "verdict": "",
       "source": "core",
-      "ai_failed": true,
+      "ai_failed": false,
       "tech_confirmed": null,
       "shadow_verdict": null
     },
@@ -84,7 +77,7 @@
       "stop_loss": null,
       "verdict": "",
       "source": "screener",
-      "ai_failed": true,
+      "ai_failed": false,
       "tech_confirmed": null,
       "shadow_verdict": null
     },
@@ -100,7 +93,7 @@
       "stop_loss": null,
       "verdict": "",
       "source": "screener",
-      "ai_failed": true,
+      "ai_failed": false,
       "tech_confirmed": null,
       "shadow_verdict": null
     },
@@ -116,7 +109,7 @@
       "stop_loss": null,
       "verdict": "",
       "source": "screener",
-      "ai_failed": true,
+      "ai_failed": false,
       "tech_confirmed": null,
       "shadow_verdict": null
     },
@@ -148,7 +141,7 @@
       "stop_loss": null,
       "verdict": "",
       "source": "screener",
-      "ai_failed": true,
+      "ai_failed": false,
       "tech_confirmed": null,
       "shadow_verdict": null
     },
@@ -164,7 +157,7 @@
       "stop_loss": null,
       "verdict": "",
       "source": "screener",
-      "ai_failed": true,
+      "ai_failed": false,
       "tech_confirmed": null,
       "shadow_verdict": null
     },
@@ -180,7 +173,7 @@
       "stop_loss": null,
       "verdict": "",
       "source": "screener",
-      "ai_failed": true,
+      "ai_failed": false,
       "tech_confirmed": null,
       "shadow_verdict": null
     },
@@ -196,7 +189,7 @@
       "stop_loss": null,
       "verdict": "",
       "source": "screener",
-      "ai_failed": true,
+      "ai_failed": false,
       "tech_confirmed": null,
       "shadow_verdict": null
     },
@@ -212,7 +205,7 @@
       "stop_loss": null,
       "verdict": "",
       "source": "screener",
-      "ai_failed": true,
+      "ai_failed": false,
       "tech_confirmed": null,
       "shadow_verdict": null
     },
@@ -228,7 +221,7 @@
       "stop_loss": null,
       "verdict": "",
       "source": "screener",
-      "ai_failed": true,
+      "ai_failed": false,
       "tech_confirmed": null,
       "shadow_verdict": null
     },
@@ -244,7 +237,7 @@
       "stop_loss": null,
       "verdict": "",
       "source": "core",
-      "ai_failed": true,
+      "ai_failed": false,
       "tech_confirmed": null,
       "shadow_verdict": null
     },
@@ -260,7 +253,7 @@
       "stop_loss": null,
       "verdict": "",
       "source": "screener",
-      "ai_failed": true,
+      "ai_failed": false,
       "tech_confirmed": null,
       "shadow_verdict": null
     }
