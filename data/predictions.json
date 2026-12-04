@@ -74517,6 +74517,20 @@
       "PANW",
       "SOXL",
       "WDC"
+    ],
+    "2026-12-04_pre": [
+      "AKAM",
+      "ANET",
+      "BIIB",
+      "CIEN",
+      "CRWD",
+      "DDOG",
+      "FTNT",
+      "IBM",
+      "NVDA",
+      "PANW",
+      "SNDK",
+      "WDC"
     ]
   },
   "extended_trigger_count": {
@@ -74642,7 +74656,8 @@
     "2026-11-14_post": 12,
     "2026-11-30_post": 9,
     "2026-12-01_pre": 12,
-    "2026-12-03_pre": 8
+    "2026-12-03_pre": 8,
+    "2026-12-04_pre": 12
   },
   "pending_protection": [],
   "pending_entries": [],
