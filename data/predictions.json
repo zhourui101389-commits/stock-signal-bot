@@ -66699,7 +66699,8 @@
           "stop_hit_day": null,
           "effective_exit_pct": 0.4966,
           "effective_exit_reason": "held_to_t5",
-          "exit_tracked": true
+          "exit_tracked": true,
+          "post_exit_5d_pct": 9.1928
         },
         {
           "symbol": "MU",
@@ -66733,7 +66734,8 @@
           "stop_hit_day": null,
           "effective_exit_pct": -2.2357,
           "effective_exit_reason": "held_to_t5",
-          "exit_tracked": true
+          "exit_tracked": true,
+          "post_exit_5d_pct": 1.7468
         },
         {
           "symbol": "SOXL",
@@ -66768,7 +66770,8 @@
           "effective_exit_pct": -13.0435,
           "effective_exit_reason": "held_to_t5",
           "exit_quality": 0.526,
-          "exit_tracked": true
+          "exit_tracked": true,
+          "post_exit_5d_pct": -6.3372
         },
         {
           "symbol": "VRSK",
@@ -66802,7 +66805,8 @@
           "stop_hit_day": null,
           "effective_exit_pct": -6.4253,
           "effective_exit_reason": "held_to_t5",
-          "exit_tracked": true
+          "exit_tracked": true,
+          "post_exit_5d_pct": -5.4498
         },
         {
           "symbol": "REGN",
@@ -66836,7 +66840,8 @@
           "stop_hit_day": null,
           "effective_exit_pct": -1.0169,
           "effective_exit_reason": "held_to_t5",
-          "exit_tracked": true
+          "exit_tracked": true,
+          "post_exit_5d_pct": 2.6701
         },
         {
           "symbol": "CNC",
@@ -66870,7 +66875,8 @@
           "stop_hit_day": null,
           "effective_exit_pct": -15.3003,
           "effective_exit_reason": "held_to_t5",
-          "exit_tracked": true
+          "exit_tracked": true,
+          "post_exit_5d_pct": -14.6315
         },
         {
           "symbol": "CHTR",
@@ -66904,7 +66910,8 @@
           "stop_hit_day": null,
           "effective_exit_pct": -8.0065,
           "effective_exit_reason": "held_to_t5",
-          "exit_tracked": true
+          "exit_tracked": true,
+          "post_exit_5d_pct": 5.6927
         },
         {
           "symbol": "FISV",
@@ -66939,7 +66946,8 @@
           "effective_exit_pct": -10.1864,
           "effective_exit_reason": "held_to_t5",
           "exit_quality": 0.841,
-          "exit_tracked": true
+          "exit_tracked": true,
+          "post_exit_5d_pct": -9.144
         },
         {
           "symbol": "IDXX",
@@ -66974,7 +66982,8 @@
           "effective_exit_pct": -2.6486,
           "effective_exit_reason": "held_to_t5",
           "exit_quality": 0.533,
-          "exit_tracked": true
+          "exit_tracked": true,
+          "post_exit_5d_pct": 0.352
         },
         {
           "symbol": "CMCSA",
@@ -67015,7 +67024,8 @@
           "stop_hit_day": null,
           "effective_exit_pct": -3.2733,
           "effective_exit_reason": "held_to_t5",
-          "exit_tracked": true
+          "exit_tracked": true,
+          "post_exit_5d_pct": -1.0284
         },
         {
           "symbol": "JKHY",
@@ -67050,7 +67060,8 @@
           "effective_exit_pct": -3.8958,
           "effective_exit_reason": "held_to_t5",
           "exit_quality": 0.361,
-          "exit_tracked": true
+          "exit_tracked": true,
+          "post_exit_5d_pct": -1.6489
         },
         {
           "symbol": "APP",
@@ -67085,7 +67096,8 @@
           "effective_exit_pct": -9.737,
           "effective_exit_reason": "held_to_t5",
           "exit_quality": 0.583,
-          "exit_tracked": true
+          "exit_tracked": true,
+          "post_exit_5d_pct": 3.0345
         },
         {
           "symbol": "ROP",
@@ -67119,7 +67131,8 @@
           "stop_hit_day": null,
           "effective_exit_pct": -5.067,
           "effective_exit_reason": "held_to_t5",
-          "exit_tracked": true
+          "exit_tracked": true,
+          "post_exit_5d_pct": -0.1861
         },
         {
           "symbol": "HUM",
@@ -67153,7 +67166,8 @@
           "stop_hit_day": null,
           "effective_exit_pct": -16.8477,
           "effective_exit_reason": "held_to_t5",
-          "exit_tracked": true
+          "exit_tracked": true,
+          "post_exit_5d_pct": -10.9724
         },
         {
           "symbol": "EW",
@@ -67188,7 +67202,8 @@
           "effective_exit_pct": -1.8124,
           "effective_exit_reason": "held_to_t5",
           "exit_quality": 0.487,
-          "exit_tracked": true
+          "exit_tracked": true,
+          "post_exit_5d_pct": -2.4868
         },
         {
           "symbol": "CLX",
@@ -67223,7 +67238,8 @@
           "effective_exit_pct": -5.3191,
           "effective_exit_reason": "held_to_t5",
           "exit_quality": 0.684,
-          "exit_tracked": true
+          "exit_tracked": true,
+          "post_exit_5d_pct": -1.1437
         },
         {
           "symbol": "GEN",
@@ -67257,7 +67273,8 @@
           "stop_hit_day": null,
           "effective_exit_pct": -1.3651,
           "effective_exit_reason": "held_to_t5",
-          "exit_tracked": true
+          "exit_tracked": true,
+          "post_exit_5d_pct": 0.1645
         },
         {
           "symbol": "CHD",
@@ -67291,7 +67308,8 @@
           "stop_hit_day": null,
           "effective_exit_pct": -2.5972,
           "effective_exit_reason": "held_to_t5",
-          "exit_tracked": true
+          "exit_tracked": true,
+          "post_exit_5d_pct": -3.3206
         },
         {
           "symbol": "CL",
@@ -67326,7 +67344,8 @@
           "effective_exit_pct": -2.3765,
           "effective_exit_reason": "held_to_t5",
           "exit_quality": 0.516,
-          "exit_tracked": true
+          "exit_tracked": true,
+          "post_exit_5d_pct": -3.8321
         },
         {
           "symbol": "ED",
@@ -67360,7 +67379,8 @@
           "stop_hit_day": null,
           "effective_exit_pct": -2.8799,
           "effective_exit_reason": "held_to_t5",
-          "exit_tracked": true
+          "exit_tracked": true,
+          "post_exit_5d_pct": -3.2245
         },
         {
           "symbol": "AFL",
@@ -67394,7 +67414,8 @@
           "stop_hit_day": null,
           "effective_exit_pct": -2.3501,
           "effective_exit_reason": "held_to_t5",
-          "exit_tracked": true
+          "exit_tracked": true,
+          "post_exit_5d_pct": -2.7092
         },
         {
           "symbol": "ELV",
@@ -67429,7 +67450,8 @@
           "effective_exit_pct": -13.9414,
           "effective_exit_reason": "held_to_t5",
           "exit_quality": 0.076,
-          "exit_tracked": true
+          "exit_tracked": true,
+          "post_exit_5d_pct": -15.6023
         }
       ]
     },
