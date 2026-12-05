@@ -15,7 +15,13 @@
       "source": "core",
       "ai_failed": false,
       "tech_confirmed": null,
-      "shadow_verdict": null
+      "shadow_verdict": null,
+      "close_price": null,
+      "actual_pct": null,
+      "correct": null,
+      "inconclusive": false,
+      "hit_target": false,
+      "hit_stop": false
     },
     {
       "symbol": "SOXL",
@@ -31,7 +37,13 @@
       "source": "core",
       "ai_failed": false,
       "tech_confirmed": null,
-      "shadow_verdict": null
+      "shadow_verdict": null,
+      "close_price": null,
+      "actual_pct": null,
+      "correct": null,
+      "inconclusive": false,
+      "hit_target": false,
+      "hit_stop": false
     },
     {
       "symbol": "IBM",
@@ -47,7 +59,13 @@
       "source": "screener",
       "ai_failed": false,
       "tech_confirmed": null,
-      "shadow_verdict": null
+      "shadow_verdict": null,
+      "close_price": null,
+      "actual_pct": null,
+      "correct": null,
+      "inconclusive": false,
+      "hit_target": false,
+      "hit_stop": false
     }
   ],
   "history": [
@@ -65377,7 +65395,8 @@
           "stop_hit_day": null,
           "effective_exit_pct": -8.5307,
           "effective_exit_reason": "held_to_t5",
-          "exit_tracked": true
+          "exit_tracked": true,
+          "post_exit_5d_pct": 6.85
         },
         {
           "symbol": "MU",
@@ -65411,7 +65430,8 @@
           "stop_hit_day": null,
           "effective_exit_pct": -11.5985,
           "effective_exit_reason": "held_to_t5",
-          "exit_tracked": true
+          "exit_tracked": true,
+          "post_exit_5d_pct": 0.9952
         },
         {
           "symbol": "SOXL",
@@ -65445,7 +65465,8 @@
           "stop_hit_day": null,
           "effective_exit_pct": -33.5643,
           "effective_exit_reason": "held_to_t5",
-          "exit_tracked": true
+          "exit_tracked": true,
+          "post_exit_5d_pct": -14.2042
         },
         {
           "symbol": "ROP",
@@ -65485,7 +65506,8 @@
           "stop_hit_day": null,
           "effective_exit_pct": -1.4967,
           "effective_exit_reason": "held_to_t5",
-          "exit_tracked": true
+          "exit_tracked": true,
+          "post_exit_5d_pct": 0.9882
         },
         {
           "symbol": "TSN",
@@ -65520,7 +65542,8 @@
           "effective_exit_pct": -0.3614,
           "effective_exit_reason": "held_to_t5",
           "exit_quality": 0.645,
-          "exit_tracked": true
+          "exit_tracked": true,
+          "post_exit_5d_pct": -1.2255
         },
         {
           "symbol": "REGN",
@@ -65555,7 +65578,8 @@
           "effective_exit_pct": 2.7181,
           "effective_exit_reason": "held_to_t5",
           "exit_quality": 0.015,
-          "exit_tracked": true
+          "exit_tracked": true,
+          "post_exit_5d_pct": 3.9169
         },
         {
           "symbol": "JKHY",
@@ -65596,7 +65620,8 @@
           "effective_exit_pct": -0.8775,
           "effective_exit_reason": "held_to_t5",
           "exit_quality": 0.84,
-          "exit_tracked": true
+          "exit_tracked": true,
+          "post_exit_5d_pct": 1.0117
         },
         {
           "symbol": "CLX",
@@ -65631,7 +65656,8 @@
           "effective_exit_pct": -2.1271,
           "effective_exit_reason": "held_to_t5",
           "exit_quality": 0.307,
-          "exit_tracked": true
+          "exit_tracked": true,
+          "post_exit_5d_pct": 0.9332
         },
         {
           "symbol": "CNC",
@@ -65671,7 +65697,8 @@
           "stop_hit_day": null,
           "effective_exit_pct": -13.9361,
           "effective_exit_reason": "held_to_t5",
-          "exit_tracked": true
+          "exit_tracked": true,
+          "post_exit_5d_pct": -13.5348
         },
         {
           "symbol": "ELV",
@@ -65712,7 +65739,8 @@
           "effective_exit_pct": -12.3487,
           "effective_exit_reason": "held_to_t5",
           "exit_quality": 0.241,
-          "exit_tracked": true
+          "exit_tracked": true,
+          "post_exit_5d_pct": -14.3106
         },
         {
           "symbol": "GEN",
@@ -65746,7 +65774,8 @@
           "stop_hit_day": null,
           "effective_exit_pct": 0.4696,
           "effective_exit_reason": "held_to_t5",
-          "exit_tracked": true
+          "exit_tracked": true,
+          "post_exit_5d_pct": 5.5015
         },
         {
           "symbol": "CL",
@@ -65787,7 +65816,8 @@
           "effective_exit_pct": -1.7328,
           "effective_exit_reason": "held_to_t5",
           "exit_quality": 0.916,
-          "exit_tracked": true
+          "exit_tracked": true,
+          "post_exit_5d_pct": -2.3864
         },
         {
           "symbol": "HUM",
@@ -65827,7 +65857,8 @@
           "stop_hit_day": null,
           "effective_exit_pct": -12.6894,
           "effective_exit_reason": "held_to_t5",
-          "exit_tracked": true
+          "exit_tracked": true,
+          "post_exit_5d_pct": -6.2959
         },
         {
           "symbol": "CHTR",
@@ -65862,7 +65893,8 @@
           "effective_exit_pct": -1.8989,
           "effective_exit_reason": "held_to_t5",
           "exit_quality": 0.327,
-          "exit_tracked": true
+          "exit_tracked": true,
+          "post_exit_5d_pct": 9.9639
         },
         {
           "symbol": "CHD",
@@ -65902,7 +65934,8 @@
           "stop_hit_day": null,
           "effective_exit_pct": -2.1091,
           "effective_exit_reason": "held_to_t5",
-          "exit_tracked": true
+          "exit_tracked": true,
+          "post_exit_5d_pct": -1.6298
         },
         {
           "symbol": "AFL",
@@ -65942,7 +65975,8 @@
           "stop_hit_day": null,
           "effective_exit_pct": -1.7958,
           "effective_exit_reason": "held_to_t5",
-          "exit_tracked": true
+          "exit_tracked": true,
+          "post_exit_5d_pct": -2.4438
         },
         {
           "symbol": "FISV",
@@ -65977,7 +66011,8 @@
           "effective_exit_pct": -6.5742,
           "effective_exit_reason": "held_to_t5",
           "exit_quality": 0.557,
-          "exit_tracked": true
+          "exit_tracked": true,
+          "post_exit_5d_pct": -8.8374
         },
         {
           "symbol": "APP",
@@ -66012,7 +66047,8 @@
           "effective_exit_pct": -4.4693,
           "effective_exit_reason": "held_to_t5",
           "exit_quality": 0.411,
-          "exit_tracked": true
+          "exit_tracked": true,
+          "post_exit_5d_pct": 5.8731
         },
         {
           "symbol": "EW",
@@ -66047,7 +66083,8 @@
           "effective_exit_pct": -1.1895,
           "effective_exit_reason": "held_to_t5",
           "exit_quality": 0.175,
-          "exit_tracked": true
+          "exit_tracked": true,
+          "post_exit_5d_pct": -2.3162
         },
         {
           "symbol": "DPZ",
@@ -66082,7 +66119,8 @@
           "effective_exit_pct": 1.9328,
           "effective_exit_reason": "held_to_t5",
           "exit_quality": 0.239,
-          "exit_tracked": true
+          "exit_tracked": true,
+          "post_exit_5d_pct": 0.426
         },
         {
           "symbol": "CMCSA",
@@ -66117,7 +66155,8 @@
           "effective_exit_pct": -1.149,
           "effective_exit_reason": "held_to_t5",
           "exit_quality": 0.193,
-          "exit_tracked": true
+          "exit_tracked": true,
+          "post_exit_5d_pct": -1.4995
         },
         {
           "symbol": "CMG",
@@ -66151,7 +66190,8 @@
           "stop_hit_day": null,
           "effective_exit_pct": 2.8452,
           "effective_exit_reason": "held_to_t5",
-          "exit_tracked": true
+          "exit_tracked": true,
+          "post_exit_5d_pct": 5.5101
         },
         {
           "symbol": "IDXX",
@@ -66186,7 +66226,8 @@
           "effective_exit_pct": 2.5136,
           "effective_exit_reason": "held_to_t5",
           "exit_quality": 0.032,
-          "exit_tracked": true
+          "exit_tracked": true,
+          "post_exit_5d_pct": 3.7862
         },
         {
           "symbol": "XEL",
@@ -66221,7 +66262,8 @@
           "effective_exit_pct": 0.1239,
           "effective_exit_reason": "held_to_t5",
           "exit_quality": 0.141,
-          "exit_tracked": true
+          "exit_tracked": true,
+          "post_exit_5d_pct": 1.6105
         },
         {
           "symbol": "ED",
@@ -66255,7 +66297,8 @@
           "stop_hit_day": null,
           "effective_exit_pct": 0.2684,
           "effective_exit_reason": "held_to_t5",
-          "exit_tracked": true
+          "exit_tracked": true,
+          "post_exit_5d_pct": 0.1258
         }
       ]
     },
@@ -69341,7 +69384,19 @@
           "t1_correct": null,
           "t3_close": 729.33,
           "t3_pct": 12.7336,
-          "t3_correct": null
+          "t3_correct": null,
+          "t5_close": 727.08,
+          "t5_pct": 12.3858,
+          "t5_correct": null,
+          "holding_peak_pct": 19.762,
+          "holding_trough_pct": 3.5381,
+          "holding_peak_day": 4,
+          "holding_trough_day": 1,
+          "target_hit_day": null,
+          "stop_hit_day": null,
+          "effective_exit_pct": 12.3858,
+          "effective_exit_reason": "held_to_t5",
+          "exit_tracked": true
         },
         {
           "symbol": "SNDK",
@@ -69360,7 +69415,22 @@
           "shadow_verdict": null,
           "t1_close": 89.83,
           "t1_pct": 5.2366,
-          "t1_correct": null
+          "t1_correct": null,
+          "t3_close": 90.07,
+          "t3_pct": 5.5178,
+          "t3_correct": null,
+          "t5_close": 102.46,
+          "t5_pct": 20.0328,
+          "t5_correct": null,
+          "holding_peak_pct": 24.7376,
+          "holding_trough_pct": -0.1171,
+          "holding_peak_day": 5,
+          "holding_trough_day": 2,
+          "target_hit_day": null,
+          "stop_hit_day": null,
+          "effective_exit_pct": 20.0328,
+          "effective_exit_reason": "held_to_t5",
+          "exit_tracked": true
         },
         {
           "symbol": "SOXL",
@@ -69382,7 +69452,20 @@
           "t1_correct": false,
           "t3_close": 42.485,
           "t3_pct": 16.1745,
-          "t3_correct": false
+          "t3_correct": false,
+          "t5_close": 38.2,
+          "t5_pct": 4.4572,
+          "t5_correct": false,
+          "holding_peak_pct": 33.0872,
+          "holding_trough_pct": 1.2305,
+          "holding_peak_day": 4,
+          "holding_trough_day": 5,
+          "target_hit_day": null,
+          "stop_hit_day": null,
+          "effective_exit_pct": 4.4572,
+          "effective_exit_reason": "held_to_t5",
+          "exit_quality": 0.899,
+          "exit_tracked": true
         },
         {
           "symbol": "TME",
@@ -69404,7 +69487,20 @@
           "t1_correct": true,
           "t3_close": 10.2912,
           "t3_pct": 1.8931,
-          "t3_correct": true
+          "t3_correct": true,
+          "t5_close": 9.8,
+          "t5_pct": -2.9703,
+          "t5_correct": false,
+          "holding_peak_pct": 4.1584,
+          "holding_trough_pct": -3.3663,
+          "holding_peak_day": 1,
+          "holding_trough_day": 5,
+          "target_hit_day": null,
+          "stop_hit_day": null,
+          "effective_exit_pct": -2.9703,
+          "effective_exit_reason": "held_to_t5",
+          "exit_quality": 0.053,
+          "exit_tracked": true
         },
         {
           "symbol": "REGN",
@@ -69426,7 +69522,20 @@
           "t1_correct": false,
           "t3_close": 1004.435,
           "t3_pct": 1.2392,
-          "t3_correct": true
+          "t3_correct": true,
+          "t5_close": 1018.84,
+          "t5_pct": 2.6912,
+          "t5_correct": true,
+          "holding_peak_pct": 3.0792,
+          "holding_trough_pct": -2.7547,
+          "holding_peak_day": 5,
+          "holding_trough_day": 1,
+          "target_hit_day": null,
+          "stop_hit_day": null,
+          "effective_exit_pct": 2.6912,
+          "effective_exit_reason": "held_to_t5",
+          "exit_quality": 0.933,
+          "exit_tracked": true
         },
         {
           "symbol": "CHTR",
@@ -69448,7 +69557,20 @@
           "t1_correct": true,
           "t3_close": 153.01,
           "t3_pct": -0.5589,
-          "t3_correct": true
+          "t3_correct": true,
+          "t5_close": 150.29,
+          "t5_pct": -2.3266,
+          "t5_correct": true,
+          "holding_peak_pct": 1.3128,
+          "holding_trough_pct": -4.8548,
+          "holding_peak_day": 5,
+          "holding_trough_day": 3,
+          "target_hit_day": null,
+          "stop_hit_day": null,
+          "effective_exit_pct": -2.3266,
+          "effective_exit_reason": "held_to_t5",
+          "exit_quality": 0.59,
+          "exit_tracked": true
         },
         {
           "symbol": "GPN",
@@ -69470,7 +69592,20 @@
           "t1_correct": false,
           "t3_close": 96.75,
           "t3_pct": -0.2988,
-          "t3_correct": null
+          "t3_correct": null,
+          "t5_close": 94.57,
+          "t5_pct": -2.5453,
+          "t5_correct": false,
+          "holding_peak_pct": 0.7007,
+          "holding_trough_pct": -4.5857,
+          "holding_peak_day": 3,
+          "holding_trough_day": 4,
+          "target_hit_day": null,
+          "stop_hit_day": null,
+          "effective_exit_pct": -2.5453,
+          "effective_exit_reason": "held_to_t5",
+          "exit_quality": 0.386,
+          "exit_tracked": true
         },
         {
           "symbol": "CLX",
@@ -69492,7 +69627,20 @@
           "t1_correct": false,
           "t3_close": 109.77,
           "t3_pct": -1.3392,
-          "t3_correct": true
+          "t3_correct": true,
+          "t5_close": 112.71,
+          "t5_pct": 1.3033,
+          "t5_correct": false,
+          "holding_peak_pct": 3.0289,
+          "holding_trough_pct": -2.4178,
+          "holding_peak_day": 5,
+          "holding_trough_day": 2,
+          "target_hit_day": null,
+          "stop_hit_day": null,
+          "effective_exit_pct": 1.3033,
+          "effective_exit_reason": "held_to_t5",
+          "exit_quality": 0.317,
+          "exit_tracked": true
         },
         {
           "symbol": "IDXX",
@@ -69514,7 +69662,19 @@
           "t1_correct": null,
           "t3_close": 719.59,
           "t3_pct": 0.0501,
-          "t3_correct": null
+          "t3_correct": null,
+          "t5_close": 721.02,
+          "t5_pct": 0.2489,
+          "t5_correct": null,
+          "holding_peak_pct": 2.0717,
+          "holding_trough_pct": -2.6709,
+          "holding_peak_day": 1,
+          "holding_trough_day": 4,
+          "target_hit_day": null,
+          "stop_hit_day": null,
+          "effective_exit_pct": 0.2489,
+          "effective_exit_reason": "held_to_t5",
+          "exit_tracked": true
         },
         {
           "symbol": "BRO",
@@ -69536,7 +69696,19 @@
           "t1_correct": null,
           "t3_close": 75.33,
           "t3_pct": -3.8913,
-          "t3_correct": null
+          "t3_correct": null,
+          "t5_close": 75.26,
+          "t5_pct": -3.9806,
+          "t5_correct": null,
+          "holding_peak_pct": -0.1276,
+          "holding_trough_pct": -6.0219,
+          "holding_peak_day": 1,
+          "holding_trough_day": 2,
+          "target_hit_day": null,
+          "stop_hit_day": null,
+          "effective_exit_pct": -3.9806,
+          "effective_exit_reason": "held_to_t5",
+          "exit_tracked": true
         }
       ]
     },
@@ -69569,7 +69741,19 @@
           "t1_correct": null,
           "t3_close": 729.36,
           "t3_pct": 12.7382,
-          "t3_correct": null
+          "t3_correct": null,
+          "t5_close": 727.08,
+          "t5_pct": 12.3858,
+          "t5_correct": null,
+          "holding_peak_pct": 19.762,
+          "holding_trough_pct": 3.5381,
+          "holding_peak_day": 4,
+          "holding_trough_day": 1,
+          "target_hit_day": null,
+          "stop_hit_day": null,
+          "effective_exit_pct": 12.3858,
+          "effective_exit_reason": "held_to_t5",
+          "exit_tracked": true
         },
         {
           "symbol": "SNDK",
@@ -69594,7 +69778,22 @@
           "hit_stop": false,
           "t1_close": 89.83,
           "t1_pct": 5.2366,
-          "t1_correct": null
+          "t1_correct": null,
+          "t3_close": 90.07,
+          "t3_pct": 5.5178,
+          "t3_correct": null,
+          "t5_close": 102.46,
+          "t5_pct": 20.0328,
+          "t5_correct": null,
+          "holding_peak_pct": 24.7376,
+          "holding_trough_pct": -0.1171,
+          "holding_peak_day": 5,
+          "holding_trough_day": 2,
+          "target_hit_day": null,
+          "stop_hit_day": null,
+          "effective_exit_pct": 20.0328,
+          "effective_exit_reason": "held_to_t5",
+          "exit_tracked": true
         },
         {
           "symbol": "SOXL",
@@ -69622,7 +69821,19 @@
           "t1_correct": null,
           "t3_close": 42.494,
           "t3_pct": 16.1991,
-          "t3_correct": null
+          "t3_correct": null,
+          "t5_close": 38.2,
+          "t5_pct": 4.4572,
+          "t5_correct": null,
+          "holding_peak_pct": 33.0872,
+          "holding_trough_pct": 1.2305,
+          "holding_peak_day": 4,
+          "holding_trough_day": 5,
+          "target_hit_day": null,
+          "stop_hit_day": null,
+          "effective_exit_pct": 4.4572,
+          "effective_exit_reason": "held_to_t5",
+          "exit_tracked": true
         },
         {
           "symbol": "TME",
@@ -69650,7 +69861,20 @@
           "t1_correct": true,
           "t3_close": 10.2912,
           "t3_pct": 1.8931,
-          "t3_correct": true
+          "t3_correct": true,
+          "t5_close": 9.8,
+          "t5_pct": -2.9703,
+          "t5_correct": false,
+          "holding_peak_pct": 4.1584,
+          "holding_trough_pct": -3.3663,
+          "holding_peak_day": 1,
+          "holding_trough_day": 5,
+          "target_hit_day": null,
+          "stop_hit_day": null,
+          "effective_exit_pct": -2.9703,
+          "effective_exit_reason": "held_to_t5",
+          "exit_quality": 0.053,
+          "exit_tracked": true
         },
         {
           "symbol": "CHTR",
@@ -69678,7 +69902,20 @@
           "t1_correct": true,
           "t3_close": 153.01,
           "t3_pct": -0.5589,
-          "t3_correct": true
+          "t3_correct": true,
+          "t5_close": 150.29,
+          "t5_pct": -2.3266,
+          "t5_correct": true,
+          "holding_peak_pct": 1.3128,
+          "holding_trough_pct": -4.8548,
+          "holding_peak_day": 5,
+          "holding_trough_day": 3,
+          "target_hit_day": null,
+          "stop_hit_day": null,
+          "effective_exit_pct": -2.3266,
+          "effective_exit_reason": "held_to_t5",
+          "exit_quality": 0.59,
+          "exit_tracked": true
         },
         {
           "symbol": "BRO",
@@ -69706,7 +69943,19 @@
           "t1_correct": null,
           "t3_close": 75.33,
           "t3_pct": -3.8913,
-          "t3_correct": null
+          "t3_correct": null,
+          "t5_close": 75.26,
+          "t5_pct": -3.9806,
+          "t5_correct": null,
+          "holding_peak_pct": -0.1276,
+          "holding_trough_pct": -6.0219,
+          "holding_peak_day": 1,
+          "holding_trough_day": 2,
+          "target_hit_day": null,
+          "stop_hit_day": null,
+          "effective_exit_pct": -3.9806,
+          "effective_exit_reason": "held_to_t5",
+          "exit_tracked": true
         },
         {
           "symbol": "CLX",
@@ -69734,7 +69983,20 @@
           "t1_correct": false,
           "t3_close": 109.77,
           "t3_pct": -1.3392,
-          "t3_correct": true
+          "t3_correct": true,
+          "t5_close": 112.71,
+          "t5_pct": 1.3033,
+          "t5_correct": false,
+          "holding_peak_pct": 3.0289,
+          "holding_trough_pct": -2.4178,
+          "holding_peak_day": 5,
+          "holding_trough_day": 2,
+          "target_hit_day": null,
+          "stop_hit_day": null,
+          "effective_exit_pct": 1.3033,
+          "effective_exit_reason": "held_to_t5",
+          "exit_quality": 0.317,
+          "exit_tracked": true
         },
         {
           "symbol": "REGN",
@@ -69762,7 +70024,20 @@
           "t1_correct": false,
           "t3_close": 1004.435,
           "t3_pct": 1.2392,
-          "t3_correct": true
+          "t3_correct": true,
+          "t5_close": 1018.84,
+          "t5_pct": 2.6912,
+          "t5_correct": true,
+          "holding_peak_pct": 3.0792,
+          "holding_trough_pct": -2.7547,
+          "holding_peak_day": 5,
+          "holding_trough_day": 1,
+          "target_hit_day": null,
+          "stop_hit_day": null,
+          "effective_exit_pct": 2.6912,
+          "effective_exit_reason": "held_to_t5",
+          "exit_quality": 0.933,
+          "exit_tracked": true
         },
         {
           "symbol": "GPN",
@@ -69790,7 +70065,20 @@
           "t1_correct": false,
           "t3_close": 96.75,
           "t3_pct": -0.2988,
-          "t3_correct": null
+          "t3_correct": null,
+          "t5_close": 94.57,
+          "t5_pct": -2.5453,
+          "t5_correct": false,
+          "holding_peak_pct": 0.7007,
+          "holding_trough_pct": -4.5857,
+          "holding_peak_day": 3,
+          "holding_trough_day": 4,
+          "target_hit_day": null,
+          "stop_hit_day": null,
+          "effective_exit_pct": -2.5453,
+          "effective_exit_reason": "held_to_t5",
+          "exit_quality": 0.386,
+          "exit_tracked": true
         },
         {
           "symbol": "IDXX",
@@ -69818,7 +70106,19 @@
           "t1_correct": null,
           "t3_close": 719.59,
           "t3_pct": 0.0501,
-          "t3_correct": null
+          "t3_correct": null,
+          "t5_close": 721.02,
+          "t5_pct": 0.2489,
+          "t5_correct": null,
+          "holding_peak_pct": 2.0717,
+          "holding_trough_pct": -2.6709,
+          "holding_peak_day": 1,
+          "holding_trough_day": 4,
+          "target_hit_day": null,
+          "stop_hit_day": null,
+          "effective_exit_pct": 0.2489,
+          "effective_exit_reason": "held_to_t5",
+          "exit_tracked": true
         },
         {
           "symbol": "TSCO",
@@ -69846,7 +70146,19 @@
           "t1_correct": null,
           "t3_close": 37.83,
           "t3_pct": -5.4486,
-          "t3_correct": null
+          "t3_correct": null,
+          "t5_close": 37.39,
+          "t5_pct": -6.5484,
+          "t5_correct": null,
+          "holding_peak_pct": -0.8498,
+          "holding_trough_pct": -7.7231,
+          "holding_peak_day": 1,
+          "holding_trough_day": 5,
+          "target_hit_day": null,
+          "stop_hit_day": null,
+          "effective_exit_pct": -6.5484,
+          "effective_exit_reason": "held_to_t5",
+          "exit_tracked": true
         }
       ]
     },
@@ -69876,7 +70188,10 @@
           "hit_stop": false,
           "t1_close": 42.225,
           "t1_pct": 3.1639,
-          "t1_correct": null
+          "t1_correct": null,
+          "t3_close": 42.23,
+          "t3_pct": 3.1762,
+          "t3_correct": null
         },
         {
           "symbol": "INTC",
@@ -69901,7 +70216,10 @@
           "hit_stop": false,
           "t1_close": 60.14,
           "t1_pct": 1.5878,
-          "t1_correct": null
+          "t1_correct": null,
+          "t3_close": 58.51,
+          "t3_pct": -1.1655,
+          "t3_correct": null
         },
         {
           "symbol": "MU",
@@ -69926,7 +70244,10 @@
           "hit_stop": false,
           "t1_close": 729.36,
           "t1_pct": 5.6339,
-          "t1_correct": null
+          "t1_correct": null,
+          "t3_close": 727.08,
+          "t3_pct": 5.3037,
+          "t3_correct": null
         },
         {
           "symbol": "SOXL",
@@ -69951,7 +70272,10 @@
           "hit_stop": false,
           "t1_close": 42.494,
           "t1_pct": 7.3081,
-          "t1_correct": null
+          "t1_correct": null,
+          "t3_close": 38.2,
+          "t3_pct": -3.5354,
+          "t3_correct": null
         },
         {
           "symbol": "MRNA",
@@ -69976,7 +70300,10 @@
           "hit_stop": false,
           "t1_close": 254.5279,
           "t1_pct": 4.4003,
-          "t1_correct": true
+          "t1_correct": true,
+          "t3_close": 253.34,
+          "t3_pct": 3.913,
+          "t3_correct": true
         },
         {
           "symbol": "CHTR",
@@ -70001,7 +70328,10 @@
           "hit_stop": false,
           "t1_close": 153.01,
           "t1_pct": 1.8505,
-          "t1_correct": false
+          "t1_correct": false,
+          "t3_close": 150.29,
+          "t3_pct": 0.0399,
+          "t3_correct": null
         },
         {
           "symbol": "TME",
@@ -70026,7 +70356,10 @@
           "hit_stop": false,
           "t1_close": 10.2912,
           "t1_pct": 0.3041,
-          "t1_correct": false
+          "t1_correct": false,
+          "t3_close": 9.8,
+          "t3_pct": -4.4834,
+          "t3_correct": true
         },
         {
           "symbol": "GEN",
@@ -70051,7 +70384,10 @@
           "hit_stop": false,
           "t1_close": 31.085,
           "t1_pct": 3.6167,
-          "t1_correct": true
+          "t1_correct": true,
+          "t3_close": 32.27,
+          "t3_pct": 7.5667,
+          "t3_correct": true
         },
         {
           "symbol": "REG",
@@ -70076,7 +70412,10 @@
           "hit_stop": false,
           "t1_close": 74.26,
           "t1_pct": 0.528,
-          "t1_correct": null
+          "t1_correct": null,
+          "t3_close": 76.22,
+          "t3_pct": 3.1813,
+          "t3_correct": null
         },
         {
           "symbol": "WY",
@@ -70101,7 +70440,10 @@
           "hit_stop": false,
           "t1_close": 20.675,
           "t1_pct": -0.6487,
-          "t1_correct": null
+          "t1_correct": null,
+          "t3_close": 20.21,
+          "t3_pct": -2.8832,
+          "t3_correct": null
         },
         {
           "symbol": "L",
@@ -70126,7 +70468,10 @@
           "hit_stop": false,
           "t1_close": 109.1,
           "t1_pct": -1.0162,
-          "t1_correct": null
+          "t1_correct": null,
+          "t3_close": 109.17,
+          "t3_pct": -0.9526,
+          "t3_correct": null
         },
         {
           "symbol": "DECK",
@@ -70151,7 +70496,10 @@
           "hit_stop": false,
           "t1_close": 83.08,
           "t1_pct": -0.4076,
-          "t1_correct": null
+          "t1_correct": null,
+          "t3_close": 80.31,
+          "t3_pct": -3.7281,
+          "t3_correct": null
         }
       ]
     },
@@ -70683,7 +71031,10 @@
           "correct": null,
           "inconclusive": true,
           "hit_target": false,
-          "hit_stop": false
+          "hit_stop": false,
+          "t1_close": 34.17,
+          "t1_pct": -4.0438,
+          "t1_correct": null
         },
         {
           "symbol": "DRAM",
@@ -70705,7 +71056,10 @@
           "correct": null,
           "inconclusive": true,
           "hit_target": false,
-          "hit_stop": false
+          "hit_stop": false,
+          "t1_close": 42.23,
+          "t1_pct": -4.7155,
+          "t1_correct": null
         },
         {
           "symbol": "INTC",
@@ -70727,7 +71081,10 @@
           "correct": null,
           "inconclusive": false,
           "hit_target": false,
-          "hit_stop": false
+          "hit_stop": false,
+          "t1_close": 58.51,
+          "t1_pct": -5.8795,
+          "t1_correct": null
         },
         {
           "symbol": "MU",
@@ -70749,7 +71106,10 @@
           "correct": null,
           "inconclusive": true,
           "hit_target": false,
-          "hit_stop": false
+          "hit_stop": false,
+          "t1_close": 727.08,
+          "t1_pct": -4.2535,
+          "t1_correct": null
         },
         {
           "symbol": "SNDK",
@@ -70771,7 +71131,10 @@
           "correct": null,
           "inconclusive": true,
           "hit_target": false,
-          "hit_stop": false
+          "hit_stop": false,
+          "t1_close": 102.46,
+          "t1_pct": 1.7023,
+          "t1_correct": null
         },
         {
           "symbol": "SOXL",
@@ -70793,7 +71156,10 @@
           "correct": false,
           "inconclusive": false,
           "hit_target": false,
-          "hit_stop": false
+          "hit_stop": false,
+          "t1_close": 38.2,
+          "t1_pct": -18.0521,
+          "t1_correct": true
         },
         {
           "symbol": "COHR",
@@ -70815,7 +71181,10 @@
           "correct": null,
           "inconclusive": true,
           "hit_target": false,
-          "hit_stop": false
+          "hit_stop": false,
+          "t1_close": 244.3,
+          "t1_pct": -9.9819,
+          "t1_correct": null
         },
         {
           "symbol": "CRWD",
@@ -70837,7 +71206,10 @@
           "correct": null,
           "inconclusive": false,
           "hit_target": false,
-          "hit_stop": false
+          "hit_stop": false,
+          "t1_close": 267.31,
+          "t1_pct": -2.206,
+          "t1_correct": null
         },
         {
           "symbol": "AKAM",
@@ -70859,7 +71231,10 @@
           "correct": null,
           "inconclusive": false,
           "hit_target": false,
-          "hit_stop": false
+          "hit_stop": false,
+          "t1_close": 108.82,
+          "t1_pct": 5.1096,
+          "t1_correct": null
         },
         {
           "symbol": "PWR",
@@ -70881,7 +71256,10 @@
           "correct": null,
           "inconclusive": false,
           "hit_target": false,
-          "hit_stop": false
+          "hit_stop": false,
+          "t1_close": 654.85,
+          "t1_pct": -4.944,
+          "t1_correct": null
         },
         {
           "symbol": "ANET",
@@ -70903,7 +71281,10 @@
           "correct": false,
           "inconclusive": false,
           "hit_target": false,
-          "hit_stop": false
+          "hit_stop": false,
+          "t1_close": 196.05,
+          "t1_pct": -3.2377,
+          "t1_correct": false
         },
         {
           "symbol": "FTNT",
@@ -70925,7 +71306,10 @@
           "correct": null,
           "inconclusive": false,
           "hit_target": false,
-          "hit_stop": false
+          "hit_stop": false,
+          "t1_close": 178.25,
+          "t1_pct": 6.6439,
+          "t1_correct": null
         },
         {
           "symbol": "BIIB",
@@ -70947,7 +71331,10 @@
           "correct": true,
           "inconclusive": false,
           "hit_target": false,
-          "hit_stop": false
+          "hit_stop": false,
+          "t1_close": 301.54,
+          "t1_pct": -0.0928,
+          "t1_correct": null
         },
         {
           "symbol": "FFIV",
@@ -70969,7 +71356,10 @@
           "correct": null,
           "inconclusive": true,
           "hit_target": false,
-          "hit_stop": false
+          "hit_stop": false,
+          "t1_close": 395.9,
+          "t1_pct": 0.9202,
+          "t1_correct": null
         },
         {
           "symbol": "DELL",
@@ -70991,7 +71381,10 @@
           "correct": false,
           "inconclusive": false,
           "hit_target": false,
-          "hit_stop": false
+          "hit_stop": false,
+          "t1_close": 355.17,
+          "t1_pct": -6.0794,
+          "t1_correct": false
         },
         {
           "symbol": "PANW",
@@ -71013,7 +71406,10 @@
           "correct": null,
           "inconclusive": false,
           "hit_target": false,
-          "hit_stop": false
+          "hit_stop": false,
+          "t1_close": 466.61,
+          "t1_pct": -0.0236,
+          "t1_correct": null
         },
         {
           "symbol": "GNRC",
@@ -71035,7 +71431,10 @@
           "correct": null,
           "inconclusive": true,
           "hit_target": false,
-          "hit_stop": false
+          "hit_stop": false,
+          "t1_close": 227.56,
+          "t1_pct": -2.9347,
+          "t1_correct": null
         },
         {
           "symbol": "CIEN",
@@ -71057,7 +71456,10 @@
           "correct": null,
           "inconclusive": false,
           "hit_target": false,
-          "hit_stop": false
+          "hit_stop": false,
+          "t1_close": 278.01,
+          "t1_pct": -6.1443,
+          "t1_correct": null
         },
         {
           "symbol": "DDOG",
@@ -71079,7 +71481,10 @@
           "correct": null,
           "inconclusive": false,
           "hit_target": false,
-          "hit_stop": false
+          "hit_stop": false,
+          "t1_close": 186.54,
+          "t1_pct": -6.167,
+          "t1_correct": null
         },
         {
           "symbol": "IBM",
@@ -71101,7 +71506,10 @@
           "correct": true,
           "inconclusive": false,
           "hit_target": false,
-          "hit_stop": false
+          "hit_stop": false,
+          "t1_close": 270.61,
+          "t1_pct": -2.2786,
+          "t1_correct": true
         }
       ]
     },
