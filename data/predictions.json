@@ -71425,6 +71425,19 @@
       "SOXL",
       "TSLA",
       "WDC"
+    ],
+    "2026-12-11_pre": [
+      "AKAM",
+      "ASX",
+      "DRAM",
+      "FTNT",
+      "INTC",
+      "MRVL",
+      "MXL",
+      "NVDA",
+      "SNDK",
+      "SOXL",
+      "WDC"
     ]
   },
   "extended_trigger_count": {
@@ -71553,7 +71566,8 @@
     "2026-12-03_pre": 8,
     "2026-12-04_pre": 12,
     "2026-12-07_post": 11,
-    "2026-12-09_post": 14
+    "2026-12-09_post": 14,
+    "2026-12-11_pre": 11
   },
   "pending_protection": [],
   "pending_entries": [],
