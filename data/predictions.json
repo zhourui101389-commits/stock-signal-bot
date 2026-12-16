@@ -65235,7 +65235,8 @@
           "stop_hit_day": null,
           "effective_exit_pct": 12.3858,
           "effective_exit_reason": "held_to_t5",
-          "exit_tracked": true
+          "exit_tracked": true,
+          "post_exit_5d_pct": 16.9719
         },
         {
           "symbol": "SNDK",
@@ -65275,7 +65276,8 @@
           "stop_hit_day": null,
           "effective_exit_pct": 20.0328,
           "effective_exit_reason": "held_to_t5",
-          "exit_tracked": true
+          "exit_tracked": true,
+          "post_exit_5d_pct": 0.2694
         },
         {
           "symbol": "SOXL",
@@ -65315,7 +65317,8 @@
           "stop_hit_day": null,
           "effective_exit_pct": 4.4572,
           "effective_exit_reason": "held_to_t5",
-          "exit_tracked": true
+          "exit_tracked": true,
+          "post_exit_5d_pct": -7.7659
         },
         {
           "symbol": "TME",
@@ -65356,7 +65359,8 @@
           "effective_exit_pct": -2.9703,
           "effective_exit_reason": "held_to_t5",
           "exit_quality": 0.053,
-          "exit_tracked": true
+          "exit_tracked": true,
+          "post_exit_5d_pct": 4.8515
         },
         {
           "symbol": "CHTR",
@@ -65397,7 +65401,8 @@
           "effective_exit_pct": -2.3266,
           "effective_exit_reason": "held_to_t5",
           "exit_quality": 0.59,
-          "exit_tracked": true
+          "exit_tracked": true,
+          "post_exit_5d_pct": 14.2263
         },
         {
           "symbol": "BRO",
@@ -65437,7 +65442,8 @@
           "stop_hit_day": null,
           "effective_exit_pct": -3.9806,
           "effective_exit_reason": "held_to_t5",
-          "exit_tracked": true
+          "exit_tracked": true,
+          "post_exit_5d_pct": -6.7364
         },
         {
           "symbol": "CLX",
@@ -65478,7 +65484,8 @@
           "effective_exit_pct": 1.3033,
           "effective_exit_reason": "held_to_t5",
           "exit_quality": 0.317,
-          "exit_tracked": true
+          "exit_tracked": true,
+          "post_exit_5d_pct": 1.9144
         },
         {
           "symbol": "REGN",
@@ -65519,7 +65526,8 @@
           "effective_exit_pct": 2.6912,
           "effective_exit_reason": "held_to_t5",
           "exit_quality": 0.933,
-          "exit_tracked": true
+          "exit_tracked": true,
+          "post_exit_5d_pct": 4.9348
         },
         {
           "symbol": "GPN",
@@ -65560,7 +65568,8 @@
           "effective_exit_pct": -2.5453,
           "effective_exit_reason": "held_to_t5",
           "exit_quality": 0.386,
-          "exit_tracked": true
+          "exit_tracked": true,
+          "post_exit_5d_pct": -10.573
         },
         {
           "symbol": "IDXX",
@@ -65600,7 +65609,8 @@
           "stop_hit_day": null,
           "effective_exit_pct": 0.2489,
           "effective_exit_reason": "held_to_t5",
-          "exit_tracked": true
+          "exit_tracked": true,
+          "post_exit_5d_pct": -1.2027
         },
         {
           "symbol": "TSCO",
@@ -65640,7 +65650,8 @@
           "stop_hit_day": null,
           "effective_exit_pct": -6.5484,
           "effective_exit_reason": "held_to_t5",
-          "exit_tracked": true
+          "exit_tracked": true,
+          "post_exit_5d_pct": -11.4971
         }
       ]
     },
