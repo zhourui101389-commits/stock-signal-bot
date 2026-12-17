@@ -70163,6 +70163,18 @@
       "MU",
       "MXL",
       "SOXL"
+    ],
+    "2026-12-17_post": [
+      "ASX",
+      "CSCO",
+      "FTNT",
+      "INTC",
+      "MRVL",
+      "MXL",
+      "NVDA",
+      "SOXL",
+      "TKO",
+      "WDC"
     ]
   },
   "extended_trigger_count": {
@@ -70293,7 +70305,8 @@
     "2026-12-07_post": 11,
     "2026-12-09_post": 14,
     "2026-12-11_pre": 11,
-    "2026-12-16_pre": 5
+    "2026-12-16_pre": 5,
+    "2026-12-17_post": 10
   },
   "pending_protection": [],
   "pending_entries": [],
