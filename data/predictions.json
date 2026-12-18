@@ -70596,6 +70596,17 @@
       "SOXL",
       "TKO",
       "WDC"
+    ],
+    "2026-12-18_post": [
+      "CSCO",
+      "DRAM",
+      "FTNT",
+      "MU",
+      "MXL",
+      "PANW",
+      "SNDK",
+      "TSLA",
+      "WDC"
     ]
   },
   "extended_trigger_count": {
@@ -70727,7 +70738,8 @@
     "2026-12-09_post": 14,
     "2026-12-11_pre": 11,
     "2026-12-16_pre": 5,
-    "2026-12-17_post": 10
+    "2026-12-17_post": 10,
+    "2026-12-18_post": 9
   },
   "pending_protection": [],
   "pending_entries": [],
