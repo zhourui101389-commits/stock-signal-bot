@@ -66142,7 +66142,8 @@
           "stop_hit_day": null,
           "effective_exit_pct": 4.0807,
           "effective_exit_reason": "held_to_t5",
-          "exit_tracked": true
+          "exit_tracked": true,
+          "post_exit_5d_pct": 10.9053
         },
         {
           "symbol": "SOXL",
@@ -66182,7 +66183,8 @@
           "stop_hit_day": null,
           "effective_exit_pct": -11.7016,
           "effective_exit_reason": "held_to_t5",
-          "exit_tracked": true
+          "exit_tracked": true,
+          "post_exit_5d_pct": 18.5079
         },
         {
           "symbol": "IBM",
@@ -66222,7 +66224,8 @@
           "stop_hit_day": null,
           "effective_exit_pct": 1.7331,
           "effective_exit_reason": "held_to_t5",
-          "exit_tracked": true
+          "exit_tracked": true,
+          "post_exit_5d_pct": 2.2061
         }
       ]
     },
