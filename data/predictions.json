@@ -70876,6 +70876,12 @@
       "SNDK",
       "SOXL",
       "WDC"
+    ],
+    "2026-12-24_post": [
+      "MXL",
+      "NVDA",
+      "SOXL",
+      "WDC"
     ]
   },
   "extended_trigger_count": {
@@ -71009,7 +71015,8 @@
     "2026-12-16_pre": 5,
     "2026-12-17_post": 10,
     "2026-12-18_post": 9,
-    "2026-12-23_post": 8
+    "2026-12-23_post": 8,
+    "2026-12-24_post": 4
   },
   "pending_protection": [],
   "pending_entries": [],
