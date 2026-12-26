@@ -66270,7 +66270,8 @@
           "stop_hit_day": null,
           "effective_exit_pct": 12.34,
           "effective_exit_reason": "held_to_t5",
-          "exit_tracked": true
+          "exit_tracked": true,
+          "post_exit_5d_pct": 14.1273
         },
         {
           "symbol": "NVDA",
@@ -66310,7 +66311,8 @@
           "stop_hit_day": null,
           "effective_exit_pct": -7.5418,
           "effective_exit_reason": "held_to_t5",
-          "exit_tracked": true
+          "exit_tracked": true,
+          "post_exit_5d_pct": 3.1023
         },
         {
           "symbol": "SOXL",
@@ -66351,7 +66353,8 @@
           "effective_exit_pct": -6.28,
           "effective_exit_reason": "held_to_t5",
           "exit_quality": 0.882,
-          "exit_tracked": true
+          "exit_tracked": true,
+          "post_exit_5d_pct": 14.3585
         },
         {
           "symbol": "PANW",
@@ -66391,7 +66394,8 @@
           "stop_hit_day": null,
           "effective_exit_pct": -3.656,
           "effective_exit_reason": "held_to_t5",
-          "exit_tracked": true
+          "exit_tracked": true,
+          "post_exit_5d_pct": 8.292
         },
         {
           "symbol": "REGN",
@@ -66431,7 +66435,8 @@
           "stop_hit_day": null,
           "effective_exit_pct": -1.0432,
           "effective_exit_reason": "held_to_t5",
-          "exit_tracked": true
+          "exit_tracked": true,
+          "post_exit_5d_pct": -0.2937
         },
         {
           "symbol": "CHTR",
@@ -66471,7 +66476,8 @@
           "stop_hit_day": null,
           "effective_exit_pct": 8.9114,
           "effective_exit_reason": "held_to_t5",
-          "exit_tracked": true
+          "exit_tracked": true,
+          "post_exit_5d_pct": 9.7925
         },
         {
           "symbol": "AKAM",
@@ -66512,7 +66518,8 @@
           "effective_exit_pct": 1.8607,
           "effective_exit_reason": "held_to_t5",
           "exit_quality": 0.598,
-          "exit_tracked": true
+          "exit_tracked": true,
+          "post_exit_5d_pct": 10.595
         },
         {
           "symbol": "FFIV",
@@ -66552,7 +66559,8 @@
           "stop_hit_day": null,
           "effective_exit_pct": 0.485,
           "effective_exit_reason": "held_to_t5",
-          "exit_tracked": true
+          "exit_tracked": true,
+          "post_exit_5d_pct": 12.38
         },
         {
           "symbol": "CDW",
@@ -66592,7 +66600,8 @@
           "stop_hit_day": null,
           "effective_exit_pct": -8.8459,
           "effective_exit_reason": "held_to_t5",
-          "exit_tracked": true
+          "exit_tracked": true,
+          "post_exit_5d_pct": -0.4673
         },
         {
           "symbol": "BIIB",
@@ -66632,7 +66641,8 @@
           "stop_hit_day": null,
           "effective_exit_pct": 0.6882,
           "effective_exit_reason": "held_to_t5",
-          "exit_tracked": true
+          "exit_tracked": true,
+          "post_exit_5d_pct": 1.0848
         },
         {
           "symbol": "FTNT",
@@ -66672,7 +66682,8 @@
           "stop_hit_day": null,
           "effective_exit_pct": 1.6183,
           "effective_exit_reason": "held_to_t5",
-          "exit_tracked": true
+          "exit_tracked": true,
+          "post_exit_5d_pct": 16.83
         },
         {
           "symbol": "CSCO",
@@ -66713,7 +66724,8 @@
           "effective_exit_pct": 6.5437,
           "effective_exit_reason": "held_to_t5",
           "exit_quality": 0.328,
-          "exit_tracked": true
+          "exit_tracked": true,
+          "post_exit_5d_pct": 18.0586
         },
         {
           "symbol": "TRGP",
@@ -66753,7 +66765,8 @@
           "stop_hit_day": null,
           "effective_exit_pct": -4.3086,
           "effective_exit_reason": "held_to_t5",
-          "exit_tracked": true
+          "exit_tracked": true,
+          "post_exit_5d_pct": 0.9471
         },
         {
           "symbol": "CHRW",
@@ -66793,7 +66806,8 @@
           "stop_hit_day": null,
           "effective_exit_pct": -3.6024,
           "effective_exit_reason": "held_to_t5",
-          "exit_tracked": true
+          "exit_tracked": true,
+          "post_exit_5d_pct": -1.0919
         }
       ]
     },
