@@ -71256,6 +71256,11 @@
     "2026-12-25_post": [
       "MXL",
       "SOXL"
+    ],
+    "2026-12-31_post": [
+      "FTNT",
+      "PANW",
+      "SOXL"
     ]
   },
   "extended_trigger_count": {
@@ -71391,7 +71396,8 @@
     "2026-12-18_post": 9,
     "2026-12-23_post": 8,
     "2026-12-24_post": 4,
-    "2026-12-25_post": 2
+    "2026-12-25_post": 2,
+    "2026-12-31_post": 3
   },
   "pending_protection": [],
   "pending_entries": [],
