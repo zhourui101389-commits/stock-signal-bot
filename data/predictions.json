@@ -68441,7 +68441,8 @@
           "stop_hit_day": null,
           "effective_exit_pct": 2.1833,
           "effective_exit_reason": "held_to_t5",
-          "exit_tracked": true
+          "exit_tracked": true,
+          "post_exit_5d_pct": -4.3158
         },
         {
           "symbol": "INTC",
@@ -68481,7 +68482,8 @@
           "stop_hit_day": null,
           "effective_exit_pct": 9.6606,
           "effective_exit_reason": "held_to_t5",
-          "exit_tracked": true
+          "exit_tracked": true,
+          "post_exit_5d_pct": 9.0821
         },
         {
           "symbol": "MU",
@@ -68521,7 +68523,8 @@
           "stop_hit_day": null,
           "effective_exit_pct": 1.537,
           "effective_exit_reason": "held_to_t5",
-          "exit_tracked": true
+          "exit_tracked": true,
+          "post_exit_5d_pct": -8.3947
         },
         {
           "symbol": "SOXL",
@@ -68561,7 +68564,8 @@
           "stop_hit_day": null,
           "effective_exit_pct": 18.1846,
           "effective_exit_reason": "held_to_t5",
-          "exit_tracked": true
+          "exit_tracked": true,
+          "post_exit_5d_pct": 9.7274
         },
         {
           "symbol": "FTNT",
@@ -68601,7 +68605,8 @@
           "stop_hit_day": null,
           "effective_exit_pct": 16.8439,
           "effective_exit_reason": "held_to_t5",
-          "exit_tracked": true
+          "exit_tracked": true,
+          "post_exit_5d_pct": 27.5881
         },
         {
           "symbol": "CMG",
@@ -68641,7 +68646,8 @@
           "stop_hit_day": null,
           "effective_exit_pct": -2.3348,
           "effective_exit_reason": "held_to_t5",
-          "exit_tracked": true
+          "exit_tracked": true,
+          "post_exit_5d_pct": -1.1674
         },
         {
           "symbol": "CPRT",
@@ -68681,7 +68687,8 @@
           "stop_hit_day": null,
           "effective_exit_pct": 2.6284,
           "effective_exit_reason": "held_to_t5",
-          "exit_tracked": true
+          "exit_tracked": true,
+          "post_exit_5d_pct": 2.8729
         },
         {
           "symbol": "TKO",
@@ -68722,7 +68729,8 @@
           "effective_exit_pct": 3.2239,
           "effective_exit_reason": "held_to_t5",
           "exit_quality": 0.001,
-          "exit_tracked": true
+          "exit_tracked": true,
+          "post_exit_5d_pct": 3.3298
         },
         {
           "symbol": "CSCO",
@@ -68762,7 +68770,8 @@
           "stop_hit_day": null,
           "effective_exit_pct": 10.7982,
           "effective_exit_reason": "held_to_t5",
-          "exit_tracked": true
+          "exit_tracked": true,
+          "post_exit_5d_pct": 16.5324
         },
         {
           "symbol": "FFIV",
@@ -68802,7 +68811,8 @@
           "stop_hit_day": null,
           "effective_exit_pct": 12.8532,
           "effective_exit_reason": "held_to_t5",
-          "exit_tracked": true
+          "exit_tracked": true,
+          "post_exit_5d_pct": 18.1624
         },
         {
           "symbol": "CHTR",
@@ -68843,7 +68853,8 @@
           "effective_exit_pct": 0.1853,
           "effective_exit_reason": "held_to_t5",
           "exit_quality": 0.574,
-          "exit_tracked": true
+          "exit_tracked": true,
+          "post_exit_5d_pct": 2.1869
         },
         {
           "symbol": "ASX",
@@ -68883,7 +68894,8 @@
           "stop_hit_day": null,
           "effective_exit_pct": 7.4036,
           "effective_exit_reason": "held_to_t5",
-          "exit_tracked": true
+          "exit_tracked": true,
+          "post_exit_5d_pct": 4.5036
         },
         {
           "symbol": "MLM",
@@ -68924,7 +68936,8 @@
           "effective_exit_pct": -2.0624,
           "effective_exit_reason": "held_to_t5",
           "exit_quality": 0.218,
-          "exit_tracked": true
+          "exit_tracked": true,
+          "post_exit_5d_pct": -0.4866
         },
         {
           "symbol": "TME",
@@ -68964,7 +68977,8 @@
           "stop_hit_day": null,
           "effective_exit_pct": -1.4871,
           "effective_exit_reason": "held_to_t5",
-          "exit_tracked": true
+          "exit_tracked": true,
+          "post_exit_5d_pct": -4.2027
         },
         {
           "symbol": "AXON",
@@ -69004,7 +69018,8 @@
           "stop_hit_day": null,
           "effective_exit_pct": 10.673,
           "effective_exit_reason": "held_to_t5",
-          "exit_tracked": true
+          "exit_tracked": true,
+          "post_exit_5d_pct": 10.9471
         }
       ]
     },
